@@ -6,7 +6,7 @@ I’m a platform engineering lead and solutions architect based in San Jose, Cal
 - **Pump:** Led infrastructure architecture and DevOps for an AWS and Kubernetes FinOps platform. I also helped build out the Solutions Architecture team by defining the hiring profile and interviewing candidates.
 - **Seqera:** Built infrastructure for scientific and ML workloads and led development of the Seqera Terraform provider.
 
-**What I work with:** AWS, Kubernetes, Terraform, GitOps, Python, and Go. I have an MSc in Artificial Intelligence from the University of Hull.
+**What I work with:** AWS, GCP, Kubernetes, Terraform, Pulumi, GitOps, Python, and Go. I have an MSc in Artificial Intelligence from the University of Hull.
 
 ## Selected projects
 
